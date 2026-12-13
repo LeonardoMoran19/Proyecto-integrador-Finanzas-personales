@@ -1,0 +1,471 @@
+{
+    "movimientos": [
+        {
+            "tipo": "Ingreso",
+            "fecha": "2026-10-01",
+            "categoria": "Salario",
+            "monto": "850.00",
+            "descripcion": "Sueldo mensual",
+            "id": "ce008013709e5d00add22d109e4710dd"
+        },
+        {
+            "tipo": "Ingreso",
+            "fecha": "2026-10-04",
+            "categoria": "Ventas",
+            "monto": "90.00",
+            "descripcion": "Venta de artículos",
+            "id": "b53d8c194a6651249e2cadc16d667e50"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-02",
+            "categoria": "Vivienda",
+            "monto": "250.00",
+            "descripcion": "Alquiler",
+            "id": "53d24a514fc658929816477e79415743"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-03",
+            "categoria": "Alimentación",
+            "monto": "85.50",
+            "descripcion": "Compra de supermercado",
+            "id": "883aceadf9f25ec087f5ed9c513e56c2"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-05",
+            "categoria": "Transporte",
+            "monto": "25.00",
+            "descripcion": "Recarga de transporte",
+            "id": "b6740bf0322d5123939a4a259e89afc9"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-07",
+            "categoria": "Servicios",
+            "monto": "42.00",
+            "descripcion": "Internet",
+            "id": "43bc6e76918e51ba8135073f8b396ec6"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-09",
+            "categoria": "Alimentación",
+            "monto": "56.75",
+            "descripcion": "Compras de alimentos",
+            "id": "52a890d3310d53aaa689fe915575d28b"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-11",
+            "categoria": "Educación",
+            "monto": "65.00",
+            "descripcion": "Material de estudio",
+            "id": "f41e1d04ff3254b4bddb1ecd5907dc99"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-13",
+            "categoria": "Salud",
+            "monto": "20.00",
+            "descripcion": "Farmacia",
+            "id": "f7413915584c50abb1daf382698c3b53"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-15",
+            "categoria": "Entretenimiento",
+            "monto": "35.00",
+            "descripcion": "Salida de fin de semana",
+            "id": "253d090f037b519d9ab306a93645b54a"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-18",
+            "categoria": "Alimentación",
+            "monto": "52.75",
+            "descripcion": "Mercado",
+            "id": "087dc232ffc9595ca5d0e915ef0d6617"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-21",
+            "categoria": "Servicios",
+            "monto": "38.00",
+            "descripcion": "Electricidad y agua",
+            "id": "b836cfe7e7875996be8ad1d42f61c3e8"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-24",
+            "categoria": "Transporte",
+            "monto": "30.00",
+            "descripcion": "Movilidad",
+            "id": "12f5bbef022851edb6761c796541b5dd"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-27",
+            "categoria": "Otros gastos",
+            "monto": "25.00",
+            "descripcion": "Artículos de hogar",
+            "id": "4c469009ae4153c0a0e8dcf33978094a"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-10-29",
+            "categoria": "Alimentación",
+            "monto": "50.00",
+            "descripcion": "Compra semanal",
+            "id": "fd9b813dce4b526aa8d6b9777946de18"
+        },
+        {
+            "tipo": "Ingreso",
+            "fecha": "2026-11-01",
+            "categoria": "Salario",
+            "monto": "850.00",
+            "descripcion": "Sueldo mensual",
+            "id": "f9b8e72795a15e059228cf6fca0c9f7b"
+        },
+        {
+            "tipo": "Ingreso",
+            "fecha": "2026-11-08",
+            "categoria": "Otros ingresos",
+            "monto": "120.00",
+            "descripcion": "Trabajo ocasional",
+            "id": "c9c242aff3f15d399c78d512b8f8ffd0"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-02",
+            "categoria": "Vivienda",
+            "monto": "250.00",
+            "descripcion": "Alquiler",
+            "id": "110289d5d48f51eb9b23ee96b942e60d"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-03",
+            "categoria": "Alimentación",
+            "monto": "95.00",
+            "descripcion": "Supermercado",
+            "id": "e96566e28b6e58088f23bb512d470408"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-04",
+            "categoria": "Transporte",
+            "monto": "30.00",
+            "descripcion": "Movilidad",
+            "id": "54002860618e5f80a93e697ccdf353de"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-06",
+            "categoria": "Servicios",
+            "monto": "42.00",
+            "descripcion": "Internet",
+            "id": "025f0a830fdb53d09184423e0084e0e7"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-08",
+            "categoria": "Educación",
+            "monto": "80.00",
+            "descripcion": "Curso",
+            "id": "803403f8a18a5c9d970c3ebc878a7fa4"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-10",
+            "categoria": "Alimentación",
+            "monto": "68.50",
+            "descripcion": "Mercado",
+            "id": "541a5777fb4355628dc9e896d5c3bce5"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-13",
+            "categoria": "Salud",
+            "monto": "75.00",
+            "descripcion": "Consulta médica",
+            "id": "09c661e1376d57a4a3f985252c69cc99"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-15",
+            "categoria": "Entretenimiento",
+            "monto": "45.00",
+            "descripcion": "Recreación",
+            "id": "2be5baab78a95f3fb04eeec7b485642d"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-18",
+            "categoria": "Alimentación",
+            "monto": "57.50",
+            "descripcion": "Compras de alimentos",
+            "id": "8a674f6425da537b9ce3c38aeabbbbdd"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-21",
+            "categoria": "Servicios",
+            "monto": "48.00",
+            "descripcion": "Electricidad y agua",
+            "id": "d8bd31fcf8cf5e5ead27b30a8cf3cefe"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-24",
+            "categoria": "Transporte",
+            "monto": "40.00",
+            "descripcion": "Movilidad",
+            "id": "e5e1522686e35f0e880f132a9dafdd2d"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-27",
+            "categoria": "Otros gastos",
+            "monto": "30.00",
+            "descripcion": "Artículos de hogar",
+            "id": "0879839163905d9c85d7a8bbb7081453"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-11-29",
+            "categoria": "Alimentación",
+            "monto": "34.00",
+            "descripcion": "Compra semanal",
+            "id": "2cda42b9e71e5970845061aa161cecd0"
+        },
+        {
+            "tipo": "Ingreso",
+            "fecha": "2026-12-01",
+            "categoria": "Salario",
+            "monto": "850.00",
+            "descripcion": "Sueldo mensual",
+            "id": "19a7bd7a5fca5df293ae5910112be817"
+        },
+        {
+            "tipo": "Ingreso",
+            "fecha": "2026-12-05",
+            "categoria": "Ventas",
+            "monto": "150.00",
+            "descripcion": "Venta de artículos",
+            "id": "6d9ce6c292495a7e8ba44c35e96f7f8b"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-02",
+            "categoria": "Vivienda",
+            "monto": "250.00",
+            "descripcion": "Alquiler",
+            "id": "3b0c9c2ab83358b4afbae9a3f88e0c0d"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-02",
+            "categoria": "Alimentación",
+            "monto": "90.50",
+            "descripcion": "Supermercado",
+            "id": "f284de3b34b054558be7737d61b1c757"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-03",
+            "categoria": "Transporte",
+            "monto": "25.00",
+            "descripcion": "Movilidad",
+            "id": "aa17faa217175179a8ba3d3807d04fd6"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-04",
+            "categoria": "Servicios",
+            "monto": "42.00",
+            "descripcion": "Internet",
+            "id": "2aeb13dca0945702a6abc792e6fe1c3a"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-05",
+            "categoria": "Educación",
+            "monto": "65.00",
+            "descripcion": "Material de estudio",
+            "id": "b77a253d81295210897e7f674e470686"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-06",
+            "categoria": "Alimentación",
+            "monto": "74.50",
+            "descripcion": "Mercado",
+            "id": "d8e6de86a89253fe9cb897ce237ab283"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-07",
+            "categoria": "Salud",
+            "monto": "30.00",
+            "descripcion": "Farmacia",
+            "id": "85df7abddf9f5fd1a1c5314c2652fb7d"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-08",
+            "categoria": "Entretenimiento",
+            "monto": "45.00",
+            "descripcion": "Salida de fin de semana",
+            "id": "a3ee7332cb135fe78565160ca77538f2"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-09",
+            "categoria": "Alimentación",
+            "monto": "60.00",
+            "descripcion": "Compra de alimentos",
+            "id": "2563fb4453c0519daac6facbdf64fb0d"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-10",
+            "categoria": "Transporte",
+            "monto": "35.00",
+            "descripcion": "Movilidad",
+            "id": "855ca65ced56579db682abe999af26fa"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-11",
+            "categoria": "Servicios",
+            "monto": "38.00",
+            "descripcion": "Electricidad y agua",
+            "id": "bd467bdc181e5617865132eec427444e"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-12",
+            "categoria": "Otros gastos",
+            "monto": "20.00",
+            "descripcion": "Artículos de hogar",
+            "id": "635b2ac967005a6684ddcfa3309409d4"
+        },
+        {
+            "tipo": "Gasto",
+            "fecha": "2026-12-12",
+            "categoria": "Entretenimiento",
+            "monto": "15.00",
+            "descripcion": "Cine",
+            "id": "32642798403058c581f3338ab8669bdb"
+        }
+    ],
+    "presupuestos": [
+        {
+            "mes": "2026-10",
+            "categoria": "Alimentación",
+            "limite": "200.00"
+        },
+        {
+            "mes": "2026-10",
+            "categoria": "Transporte",
+            "limite": "80.00"
+        },
+        {
+            "mes": "2026-10",
+            "categoria": "Vivienda",
+            "limite": "250.00"
+        },
+        {
+            "mes": "2026-10",
+            "categoria": "Servicios",
+            "limite": "100.00"
+        },
+        {
+            "mes": "2026-10",
+            "categoria": "Educación",
+            "limite": "100.00"
+        },
+        {
+            "mes": "2026-10",
+            "categoria": "Salud",
+            "limite": "60.00"
+        },
+        {
+            "mes": "2026-10",
+            "categoria": "Entretenimiento",
+            "limite": "50.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Alimentación",
+            "limite": "200.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Transporte",
+            "limite": "80.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Vivienda",
+            "limite": "250.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Servicios",
+            "limite": "100.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Educación",
+            "limite": "100.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Salud",
+            "limite": "60.00"
+        },
+        {
+            "mes": "2026-11",
+            "categoria": "Entretenimiento",
+            "limite": "50.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Alimentación",
+            "limite": "200.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Transporte",
+            "limite": "80.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Vivienda",
+            "limite": "250.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Servicios",
+            "limite": "100.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Educación",
+            "limite": "100.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Salud",
+            "limite": "60.00"
+        },
+        {
+            "mes": "2026-12",
+            "categoria": "Entretenimiento",
+            "limite": "50.00"
+        }
+    ]
+}
